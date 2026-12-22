@@ -1,0 +1,8 @@
+{
+  "dart.env": {
+    "TMPDIR": "/Volumes/kingstone/drawapp/.flutter_tmp"
+  },
+  "terminal.integrated.env.osx": {
+    "TMPDIR": "/Volumes/kingstone/drawapp/.flutter_tmp"
+  }
+}

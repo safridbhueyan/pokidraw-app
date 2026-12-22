@@ -1,0 +1,102 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../domain/activity_models.dart';
+
+/// All 10 requested interactive creative activities.
+abstract final class ActivityCatalog {
+  static const List<CreativeActivity> all = [
+    CreativeActivity(
+      id: 'act_complete',
+      title: 'Complete the Drawing',
+      subtitle: 'Finish the picture with your own imagination!',
+      emoji: '✏️',
+      color: Color(0xFFFF8A65),
+      kind: 'drawing',
+      promptHint: 'Draw a sunny sky, grass, and clouds around your picture!',
+    ),
+    CreativeActivity(
+      id: 'act_trace',
+      title: 'Trace the Dotted Lines',
+      subtitle: 'Follow the gentle guide lines step by step.',
+      emoji: '〰️',
+      color: Color(0xFF42A5F5),
+      kind: 'tutorial',
+      promptHint: 'Trace carefully along the soft purple guide!',
+    ),
+    CreativeActivity(
+      id: 'act_shapes',
+      title: 'Draw Using Shapes',
+      subtitle: 'Build a robot, rocket, or house from shapes!',
+      emoji: '🔷',
+      color: Color(0xFF7E57C2),
+      kind: 'drawing',
+      promptHint: 'Tap the Shapes tool and combine circles, squares, and stars!',
+    ),
+    CreativeActivity(
+      id: 'act_color_number',
+      title: 'Color by Number',
+      subtitle: 'Tap each region with matching bright colors.',
+      emoji: '🔢',
+      color: Color(0xFF26A69A),
+      kind: 'coloring',
+      coloringMotif: 'nat_rainbow',
+      promptHint: 'Try Red, Orange, Yellow, Green, Blue, Purple on each band!',
+    ),
+    CreativeActivity(
+      id: 'act_match_colors',
+      title: 'Match Colors',
+      subtitle: 'Pick matching colors for the butterfly wings.',
+      emoji: '🦋',
+      color: Color(0xFFEC407A),
+      kind: 'coloring',
+      coloringMotif: 'ins_butterfly',
+      promptHint: 'Give both left and right wings the same joyful colors!',
+    ),
+    CreativeActivity(
+      id: 'act_missing_half',
+      title: 'Finish the Missing Half',
+      subtitle: 'Use symmetry mode to mirror your artwork!',
+      emoji: '🪞',
+      color: Color(0xFFFFA726),
+      kind: 'drawing',
+      promptHint: 'Turn on the Symmetry guide in the top bar and draw!',
+    ),
+    CreativeActivity(
+      id: 'act_tutorial',
+      title: 'Follow a Tutorial',
+      subtitle: 'Learn to draw a cat, flower, or house.',
+      emoji: '📖',
+      color: Color(0xFF66BB6A),
+      kind: 'tutorial',
+      promptHint: 'Move through each step at your own pace!',
+    ),
+    CreativeActivity(
+      id: 'act_fav_animal',
+      title: 'Draw Your Favorite Animal',
+      subtitle: 'Cats, dogs, dragons, or silly monsters!',
+      emoji: '🦁',
+      color: Color(0xFFFF7043),
+      kind: 'drawing',
+      promptHint: 'Use brushes, stickers, and glitter to make it special!',
+    ),
+    CreativeActivity(
+      id: 'act_rainbow',
+      title: 'Create Your Own Rainbow',
+      subtitle: 'Paint a glowing rainbow with the Rainbow brush!',
+      emoji: '🌈',
+      color: Color(0xFFAB47BC),
+      kind: 'drawing',
+      promptHint: 'Select the Rainbow brush and sweep big arches across the sky!',
+    ),
+    CreativeActivity(
+      id: 'act_connect_dots',
+      title: 'Connect the Dots',
+      subtitle: 'Follow the dots to reveal a happy star!',
+      emoji: '⭐',
+      color: Color(0xFFFFCA28),
+      kind: 'coloring',
+      coloringMotif: 'spc_stars',
+      promptHint: 'Trace around the star and fill it with Glitter!',
+    ),
+  ];
+}
