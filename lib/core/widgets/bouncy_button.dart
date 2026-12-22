@@ -23,11 +23,23 @@ class _BouncyButtonState extends State<BouncyButton>
     with SingleTickerProviderStateMixin {
   late final AnimationController _controller = AnimationController(
     vsync: this,
-    duration: const Duration(milliseconds: 110),
-    lowerBound: widget.scaleDown,
-    upperBound: 1.0,
+    duration: const Duration(milliseconds: 180),
     value: 1.0,
   );
+
+  double _currentScale = 1.0;
+
+  @override
+  void initState() {
+    super.initState();
+    _controller.addListener(() {
+      if (mounted) {
+        setState(() {
+          _currentScale = _controller.value;
+        });
+      }
+    });
+  }
 
   @override
   void dispose() {
@@ -37,16 +49,28 @@ class _BouncyButtonState extends State<BouncyButton>
 
   void _onTapDown(TapDownDetails _) {
     if (widget.onTap != null) {
-      _controller.reverse();
+      _controller.animateTo(
+        widget.scaleDown,
+        duration: const Duration(milliseconds: 95),
+        curve: Curves.easeOutCubic,
+      );
     }
   }
 
   void _onTapUp(TapUpDetails _) {
-    _controller.forward();
+    _controller.animateTo(
+      1.0,
+      duration: const Duration(milliseconds: 240),
+      curve: Curves.elasticOut,
+    );
   }
 
   void _onTapCancel() {
-    _controller.forward();
+    _controller.animateTo(
+      1.0,
+      duration: const Duration(milliseconds: 200),
+      curve: Curves.easeOutBack,
+    );
   }
 
   @override
@@ -57,8 +81,8 @@ class _BouncyButtonState extends State<BouncyButton>
       onTapUp: _onTapUp,
       onTapCancel: _onTapCancel,
       onTap: widget.onTap,
-      child: ScaleTransition(
-        scale: _controller,
+      child: Transform.scale(
+        scale: _currentScale,
         child: widget.child,
       ),
     );

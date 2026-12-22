@@ -5,30 +5,21 @@
       "name": "Little Artist (Debug)",
       "request": "launch",
       "type": "dart",
-      "program": "lib/main.dart",
-      "env": {
-        "TMPDIR": "/Volumes/kingstone/drawapp/.flutter_tmp"
-      }
+      "program": "lib/main.dart"
     },
     {
       "name": "Little Artist (Profile)",
       "request": "launch",
       "type": "dart",
       "flutterMode": "profile",
-      "program": "lib/main.dart",
-      "env": {
-        "TMPDIR": "/Volumes/kingstone/drawapp/.flutter_tmp"
-      }
+      "program": "lib/main.dart"
     },
     {
       "name": "Little Artist (Release)",
       "request": "launch",
       "type": "dart",
       "flutterMode": "release",
-      "program": "lib/main.dart",
-      "env": {
-        "TMPDIR": "/Volumes/kingstone/drawapp/.flutter_tmp"
-      }
+      "program": "lib/main.dart"
     }
   ]
 }
